@@ -12,7 +12,7 @@ Before starting:
 
 `mkdir datasets/movielens/graphs`
 
-Move your train and test files inside datasets/your_dataset:
+Move your train and test files inside datasets/movielens:
 
 `mv train.dat datasets/movielens/train.dat`
 
