@@ -24,7 +24,7 @@ The training and test set must have the format:
 
     user_id item_id rating timestamp
 
-where the `user_id` should be an integer, possibly preceded by the string `user` (i.e. `13` or `user13`).
+where the `user_id` should be an integer, possibly preceded by the string `user` (i.e. `13` or `user13`) and the field separator is a space.
 
 (2): It can be done manually if using local data or querying a SPARQL endpoint using the --sparql argument (only the first time, as it will download locally the files)
 
