@@ -26,7 +26,7 @@ The training and test set must have the format:
 
 where the `user_id` should be an integer, possibly preceded by the string `user` (i.e. `13` or `user13`) and the field separator is a space.
 
-(2): It can be done manually if using local data or querying a SPARQL endpoint using the --sparql argument (only the first time, as it will download locally the files)
+(2): It can be done manually if using local data or querying a SPARQL endpoint using the --sparql argument (only the first time, as it will download locally the files). 
 
 ## Feature generation
 (3) + (4): `python src/entity2rec.py --dataset movielens --train datasets/movielens/training.dat --test datasets/movielens/test.dat --run_all`
