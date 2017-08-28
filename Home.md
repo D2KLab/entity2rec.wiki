@@ -26,7 +26,7 @@ The training and test set must have the format:
 
 where the `user_id` should be an integer, possibly preceded by the string `user` (i.e. `13` or `user13`) and the field separator is a space.
 
-(2): It can be done manually if using local data or querying a SPARQL endpoint using the --sparql argument (only the first time, as it will download locally the files) which will use the properties specified in the config.json file or look for all the properties existing in the knowledge graph. If the name of the dataset is not found in the config.json file and the --sparql argument is not specified, it will take all the files found in datasets/movielens_1m/
+(2): It can be done manually if using local data or querying a SPARQL endpoint using the --sparql argument (only the first time, as it will download locally the files) which will use the properties specified in the config.json file or look for all the properties existing in the knowledge graph. If the name of the dataset is not found in the config/properties.json file and the --sparql argument is not specified, it will take all the files found in datasets/movielens_1m/
 
 ## Feature generation
 (3) + (4): `python src/entity2rec.py --dataset movielens_1m --train datasets/movielens_1m/train.dat --test datasets/movielens_1m/test.dat --run_all`
