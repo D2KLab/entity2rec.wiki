@@ -18,7 +18,7 @@ Move your train and test files inside datasets/movielens:
 
 `mv test.dat datasets/movielens_1m/test.dat`
 
-(1): `cut -f1,2 datasets/movielens_1m/train.dat -d' ' > datasets/movielens_1m/graphs/feedback.edgelist`
+(1): `cut -f1,2 datasets/movielens_1m/train.dat -d' ' | awk -F' ' '$3 >= 4' > datasets/movielens_1m/graphs/feedback.edgelist`
 
 The training and test set must have the format:
 
