@@ -45,6 +45,9 @@ As an output, entity2rec will generate a set of property-specific relatedness sc
 1 qid:1 1:0.186378 2:0.000000 3:0.329318 4:0.420169 5:0.000000 6:0.407551 7:0.000000 8:0.355113 9:0.198874 10:0.146273 11:0.354844 # http://dbpedia.org/resource/The_Secret_Garden_(1993_film)
 
 ## Learning to Rank
-(5): From ranking/ folder: `java -jar RankLib-2.1-patched.jar -train ../features/movielens_1m/p1_q1/train.svm -ranker 6 -metric2t P@10 -tvs 0.9 -test ../features/movielens_1m/p1_q1/test.svm -norm sum`
+(5): From ranking/ folder: `java -jar RankLib-2.1-patched.jar -train ../features/movielens_1m/p1_q1/train_p1_q1.svm -ranker 6 -metric2t P@10 -tvs 0.9 -test ../features/movielens_1m/p1_q1/test_p1_q1.svm -norm sum`
 
 This command runs [RankLib](https://sourceforge.net/p/lemur/wiki/RankLib/) to learn the global relatedness model.
+
++**Memory consumption**
++The ranking may require a large amount of memory to be allocated to the Java process to avoid out of memory errors.
