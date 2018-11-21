@@ -1,6 +1,6 @@
 # Workflow
 
-An example of the workflow to run entity2rec on the Movielens dataset.
+An example of the workflow to run entity2rec (v1.0) on the Movielens dataset.
 
 ![entity2rec workflow](https://github.com/MultimediaSemantics/entity2rec/blob/master/pictures/entity2rec%20workflow.png)
 
